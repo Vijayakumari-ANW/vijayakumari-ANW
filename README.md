@@ -42,5 +42,5 @@ I am deeply interested in:
 
 ## 📫 Connect With Me
 
-🏢 Appnetwise  
 💼 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/vijaya-kumari-74796b53/)
+📧 [vijaya.kumari@appnetwise.com]
